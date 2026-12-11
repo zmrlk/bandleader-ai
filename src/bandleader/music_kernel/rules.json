@@ -1,0 +1,68 @@
+{
+  "schema_version": "music_rules_v0.1",
+  "octave_convention": "scientific_C4_60",
+  "note": "Single versioned parameter table shared by Python checker, CP-SAT generator, and future Lean 4 verifier. C4 = MIDI 60 (middle C = 261.63 Hz).",
+  "low_interval_limits": {
+    "description": "Interval semitone size -> minimum legal lower MIDI pitch (scientific C4=60). Risk regions inspired by Berklee arranging practice, calibrated for brass/keys/bass clarity; unison (0) and octave (12) are exempt.",
+    "min_lower_midi_by_semitones": {
+      "1": 64,
+      "2": 62,
+      "3": 57,
+      "4": 55,
+      "5": 53,
+      "6": 53,
+      "7": 45,
+      "8": 53,
+      "9": 52,
+      "10": 50,
+      "11": 50
+    },
+    "exempt_intervals_semitones": [0, 12, 19, 24],
+    "min_overlap_s": 0.14
+  },
+  "vocal_protection": {
+    "description": "In vocal_support profile, sustained accompanying notes within 1 semitone (m2) or 13 semitones (m9) of an active vocal pitch are forbidden unless backed by an explicit licensed exception token.",
+    "clash_intervals_mod12": [1, 11],
+    "clash_exact_semitones": [1, 13],
+    "min_overlap_s": 0.16,
+    "active_profiles": ["vocal_support", "ballad_chorale"]
+  },
+  "instruments": {
+    "vocal_lead": {"midi_min": 45, "midi_max": 84, "monophonic": true, "wind": true, "max_phrase_s": 10.0, "min_breath_s": 0.25},
+    "trumpet": {"midi_min": 55, "midi_max": 84, "monophonic": true, "wind": true, "max_phrase_s": 7.5, "min_breath_s": 0.22},
+    "horn": {"midi_min": 41, "midi_max": 77, "monophonic": true, "wind": true, "max_phrase_s": 8.0, "min_breath_s": 0.22},
+    "trombone": {"midi_min": 40, "midi_max": 72, "monophonic": true, "wind": true, "max_phrase_s": 7.5, "min_breath_s": 0.22},
+    "tuba": {"midi_min": 28, "midi_max": 58, "monophonic": true, "wind": true, "max_phrase_s": 6.5, "min_breath_s": 0.25},
+    "sax": {"midi_min": 44, "midi_max": 79, "monophonic": true, "wind": true, "max_phrase_s": 7.5, "min_breath_s": 0.22},
+    "strings_violin": {"midi_min": 55, "midi_max": 96, "monophonic": false, "wind": false, "max_phrase_s": 60.0, "min_breath_s": 0.0},
+    "strings_viola": {"midi_min": 48, "midi_max": 84, "monophonic": false, "wind": false, "max_phrase_s": 60.0, "min_breath_s": 0.0},
+    "strings_cello": {"midi_min": 36, "midi_max": 76, "monophonic": false, "wind": false, "max_phrase_s": 60.0, "min_breath_s": 0.0},
+    "bass": {"midi_min": 28, "midi_max": 64, "monophonic": true, "wind": false, "max_phrase_s": 60.0, "min_breath_s": 0.0},
+    "keys": {"midi_min": 28, "midi_max": 96, "monophonic": false, "wind": false, "max_phrase_s": 60.0, "min_breath_s": 0.0}
+  },
+  "allowed_roles": [
+    "chord_tone",
+    "allowed_tension",
+    "bass_root",
+    "vocal_melody",
+    "rest"
+  ],
+  "allowed_licenses": [
+    "dominant_b9",
+    "dominant_sharp9",
+    "dominant_sharp11",
+    "passing_tone",
+    "suspension",
+    "blue_note",
+    "planned_cluster",
+    "chromatic_approach"
+  ],
+  "allowed_profiles": [
+    "vocal_support",
+    "ballad_chorale",
+    "fanfare_unison",
+    "shout_tutti",
+    "solo_feature"
+  ],
+  "max_sample_transpose_semitones": 2.0
+}

@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-hygiene:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -e ".[dev,midi,onnx]"
+
+      - name: Lint syntax and undefined names with ruff
+        run: ruff check --select E9,F63,F7,F82 src tests examples
+
+      - name: Run OSS hygiene checks
+        run: pytest tests/test_oss_hygiene.py
+
+      - name: Run synthetic offline demo
+        run: python examples/synthetic_ear_demo.py
+
+      - name: Run deterministic unit test suite
+        run: pytest

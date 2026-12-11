@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+.venv*/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local media, weights, and sample libraries (never commit copyrighted audio or large binaries)
+datasets/
+soundfonts/
+out/
+songs/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.mp4
+*.sf2
+*.onnx
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

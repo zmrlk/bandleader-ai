@@ -1,0 +1,78 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bandleader-ai"
+version = "0.1.0"
+description = "Local, modular AI Music Ear, Formal Music Kernel, System-1 Arranger, Vocalist, and SFZ Renderer."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Karol Zamarlik" },
+]
+keywords = [
+  "audio",
+  "dsp",
+  "music-information-retrieval",
+  "music-theory",
+  "symbolic-music",
+  "sfz",
+  "vocal-synthesis",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio :: Analysis",
+  "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+]
+dependencies = [
+  "mido>=1.3.0",
+  "numpy>=1.26.0",
+  "scipy>=1.11.0",
+  "soundfile>=0.12.1",
+]
+
+[project.optional-dependencies]
+midi = [
+  "pretty_midi>=0.2.10",
+]
+onnx = [
+  "onnxruntime>=1.17.0",
+  "tokenizers>=0.19.0",
+]
+torch = [
+  "torch>=2.2.0",
+]
+beat = [
+  "beat-this>=0.1.0",
+  "torch>=2.2.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"bandleader.music_kernel" = ["rules.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

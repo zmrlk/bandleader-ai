@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "song_id": "wieczor_na_kazimierzu",
+  "title": "Wieczór na Kazimierzu (Oryginalny Demo Lead Sheet)",
+  "base_bpm": 108.0,
+  "time_signature": [4, 4],
+  "key": "A minor",
+  "bars": [
+    {
+      "bar_number": 1,
+      "section": "zwrotka",
+      "lyric": "Było kiedyś w starym mieście ciche poruszenie",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Am", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "By-ło" },
+        { "beat_offset": 1.0, "midi_note": 71, "duration_beats": 1.0, "syllable": "kie-dyś" },
+        { "beat_offset": 2.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "w sta-rym" },
+        { "beat_offset": 3.0, "midi_note": 71, "duration_beats": 1.0, "syllable": "mie-ście" }
+      ]
+    },
+    {
+      "bar_number": 2,
+      "section": "zwrotka",
+      "lyric": "Latarnie zgasły w parku a na bruku cienie",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Dm", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "La-tar-nie" },
+        { "beat_offset": 1.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "zga-sły" },
+        { "beat_offset": 2.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "w par-ku" },
+        { "beat_offset": 3.0, "midi_note": 65, "duration_beats": 1.0, "syllable": "cie-nie" }
+      ]
+    },
+    {
+      "bar_number": 3,
+      "section": "zwrotka",
+      "lyric": "Ktoś na rogu zagrał motyw z dawnej nocy",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "G7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 67, "duration_beats": 1.0, "syllable": "Ktoś na" },
+        { "beat_offset": 1.0, "midi_note": 71, "duration_beats": 1.0, "syllable": "ro-gu" },
+        { "beat_offset": 2.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "za-grał" },
+        { "beat_offset": 3.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "mo-tyw" }
+      ]
+    },
+    {
+      "bar_number": 4,
+      "section": "zwrotka",
+      "lyric": "I wiatr powoli niósł ten dźwięk do rana",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Cmaj7", "duration_beats": 2.0 },
+        { "beat_offset": 2.0, "symbol": "E7", "duration_beats": 2.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 72, "duration_beats": 1.5, "syllable": "I wiatr" },
+        { "beat_offset": 1.5, "midi_note": 71, "duration_beats": 0.5, "syllable": "niósł" },
+        { "beat_offset": 2.0, "midi_note": 68, "duration_beats": 2.0, "syllable": "dźwięk" }
+      ]
+    },
+    {
+      "bar_number": 5,
+      "section": "zwrotka",
+      "lyric": "Szliśmy wolno w stronę Wisły przez zamglony plac",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Am", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "Szli-śmy" },
+        { "beat_offset": 1.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "wol-no" },
+        { "beat_offset": 2.0, "midi_note": 76, "duration_beats": 1.0, "syllable": "w stro-nę" },
+        { "beat_offset": 3.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "Wi-sły" }
+      ]
+    },
+    {
+      "bar_number": 6,
+      "section": "zwrotka",
+      "lyric": "W oknach jeszcze tlił się ciepły blask",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Fmaj7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "W ok-nach" },
+        { "beat_offset": 1.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "jesz-cze" },
+        { "beat_offset": 2.0, "midi_note": 65, "duration_beats": 1.0, "syllable": "tlił się" },
+        { "beat_offset": 3.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "blask" }
+      ]
+    },
+    {
+      "bar_number": 7,
+      "section": "zwrotka",
+      "lyric": "Czas na chwilę stanął między nami",
+      "window_mode": "following_rubato",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Dm7", "duration_beats": 2.0 },
+        { "beat_offset": 2.0, "symbol": "Bm7b5", "duration_beats": 2.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "Czas na" },
+        { "beat_offset": 1.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "chwi-lę" },
+        { "beat_offset": 2.0, "midi_note": 71, "duration_beats": 2.0, "syllable": "sta-nął" }
+      ]
+    },
+    {
+      "bar_number": 8,
+      "section": "zwrotka",
+      "lyric": "Zanim ruszył jazz (fermata)",
+      "window_mode": "fermata_hold",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "E7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 68, "duration_beats": 1.0, "syllable": "Za-nim" },
+        { "beat_offset": 1.0, "midi_note": 71, "duration_beats": 1.0, "syllable": "ru-szył" },
+        { "beat_offset": 2.0, "midi_note": 76, "duration_beats": 2.0, "syllable": "jazz..." }
+      ]
+    },
+    {
+      "bar_number": 9,
+      "section": "refren",
+      "lyric": "Nie uciekaj miła, nie uciekaj stąd",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Am7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 76, "duration_beats": 1.0, "syllable": "Nie u-" },
+        { "beat_offset": 1.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "cie-kaj" },
+        { "beat_offset": 2.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "mi-ła" },
+        { "beat_offset": 3.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "stąd" }
+      ]
+    },
+    {
+      "bar_number": 10,
+      "section": "refren",
+      "lyric": "Zostań jeszcze chwilę, niech popłynie prąd",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Dm7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "Zo-stań" },
+        { "beat_offset": 1.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "jesz-cze" },
+        { "beat_offset": 2.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "chwi-lę" },
+        { "beat_offset": 3.0, "midi_note": 65, "duration_beats": 1.0, "syllable": "prąd" }
+      ]
+    },
+    {
+      "bar_number": 11,
+      "section": "refren",
+      "lyric": "Cały zespół słucha, każdy takt ma sens",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "G7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 67, "duration_beats": 1.0, "syllable": "Ca-ły" },
+        { "beat_offset": 1.0, "midi_note": 71, "duration_beats": 1.0, "syllable": "ze-spół" },
+        { "beat_offset": 2.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "słu-cha" },
+        { "beat_offset": 3.0, "midi_note": 79, "duration_beats": 1.0, "syllable": "sens" }
+      ]
+    },
+    {
+      "bar_number": 12,
+      "section": "refren",
+      "lyric": "Kiedy noc otula cały stary brzeg",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Cmaj7", "duration_beats": 2.0 },
+        { "beat_offset": 2.0, "symbol": "E7", "duration_beats": 2.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 76, "duration_beats": 1.5, "syllable": "Kie-dy" },
+        { "beat_offset": 1.5, "midi_note": 74, "duration_beats": 0.5, "syllable": "noc" },
+        { "beat_offset": 2.0, "midi_note": 71, "duration_beats": 2.0, "syllable": "brzeg" }
+      ]
+    },
+    {
+      "bar_number": 13,
+      "section": "refren",
+      "lyric": "Nie uciekaj miła, nie uciekaj już",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Am7", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 76, "duration_beats": 1.0, "syllable": "Nie u-" },
+        { "beat_offset": 1.0, "midi_note": 74, "duration_beats": 1.0, "syllable": "cie-kaj" },
+        { "beat_offset": 2.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "mi-ła" },
+        { "beat_offset": 3.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "już" }
+      ]
+    },
+    {
+      "bar_number": 14,
+      "section": "refren",
+      "lyric": "Zostań aż do świtu pośród jasnych wzgórz",
+      "window_mode": "leading",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Fmaj7", "duration_beats": 2.0 },
+        { "beat_offset": 2.0, "symbol": "Dm7", "duration_beats": 2.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 72, "duration_beats": 1.0, "syllable": "Zo-stań" },
+        { "beat_offset": 1.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "aż do" },
+        { "beat_offset": 2.0, "midi_note": 74, "duration_beats": 2.0, "syllable": "wzgórz" }
+      ]
+    },
+    {
+      "bar_number": 15,
+      "section": "refren",
+      "lyric": "Cicho grają trąbki w kolorowy świt",
+      "window_mode": "following_rubato",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Bm7b5", "duration_beats": 2.0 },
+        { "beat_offset": 2.0, "symbol": "E7", "duration_beats": 2.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 71, "duration_beats": 1.0, "syllable": "Ci-cho" },
+        { "beat_offset": 1.0, "midi_note": 69, "duration_beats": 1.0, "syllable": "gra-ją" },
+        { "beat_offset": 2.0, "midi_note": 68, "duration_beats": 2.0, "syllable": "świt" }
+      ]
+    },
+    {
+      "bar_number": 16,
+      "section": "refren",
+      "lyric": "I nie kończy się ten rytm",
+      "window_mode": "fermata_hold",
+      "chords": [
+        { "beat_offset": 0.0, "symbol": "Am", "duration_beats": 4.0 }
+      ],
+      "vocal_melody": [
+        { "beat_offset": 0.0, "midi_note": 69, "duration_beats": 4.0, "syllable": "rytm..." }
+      ]
+    }
+  ]
+}

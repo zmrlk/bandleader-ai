@@ -1,0 +1,68 @@
+Bandleader AI
+Copyright 2026 Karol Zamarlik
+
+This product includes software developed by Karol Zamarlik (https://github.com/zmrlk).
+
+================================================================================
+Third-Party Optional Models, Checkpoints, and Acoustic Sample Libraries
+================================================================================
+
+None of the binary weights or sample libraries listed below are bundled in this
+repository. If you download them locally to run full audio rendering, neural
+beat tracking, or neural vocal synthesis, preserve their respective licenses
+and attribution requirements:
+
+1. CPJKU beat_this (Optional neural beat/downbeat tracker)
+   - Author: Institute of Computational Perception, Johannes Kepler University Linz
+   - License: MIT License
+   - Link: https://github.com/CPJKU/beat_this
+   - Notes: Imported directly via `beat_this.model.beat_tracker` and
+     `beat_this.preprocessing` with `scipy.signal.resample_poly` so LGPL `soxr`
+     is never loaded.
+
+2. Spotify Basic Pitch ONNX (`nmp.onnx`, optional polyphonic transcription)
+   - Copyright: Spotify AB
+   - License: Apache License, Version 2.0
+   - Link: https://github.com/spotify/basic-pitch
+   - Notes: Loaded strictly as an ONNX graph via `onnxruntime` (MIT) and SciPy.
+
+3. NVIDIA BigVGAN-v2 (`nvidia/bigvgan_v2_44khz_128band_512x`, optional vocoder)
+   - Copyright: Copyright (c) 2024 NVIDIA CORPORATION
+   - License: MIT License
+   - Link: https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x
+
+4. Chiaki-Vocoder (`chiakic/chiaki-vocoder`, optional CPU ONNX vocoder)
+   - Copyright: Copyright 2026 Chiaki.C
+   - License: Apache License, Version 2.0
+   - Link: https://huggingface.co/chiakic/chiaki-vocoder
+   - Upstream attributions: VocalSet (CC-BY-4.0), NIT SONG070 F001 (CC-BY-3.0).
+
+5. Salamander Grand Piano V3 (Optional SFZ acoustic piano)
+   - Author: Alexander Holm
+   - License: Creative Commons Attribution 3.0 Unported (CC-BY-3.0)
+   - Link: https://creativecommons.org/licenses/by/3.0/
+
+6. MTG Solo Saxophones SFZ (Optional SFZ saxophone)
+   - Source recordings: Music Technology Group (MTG), Universitat Pompeu Fabra
+   - SFZ mapping: kinwie / sfzinstruments
+   - License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+   - Link: https://creativecommons.org/licenses/by/4.0/
+
+7. Versilian Studios Chamber Orchestra 2 — Community Edition (VSCO-2-CE)
+   - Author: Sam Gossner / Versilian Studios
+   - License: CC0 1.0 Universal (Public Domain)
+   - Link: https://github.com/sgossner/VSCO-2-CE
+
+8. Karoryfer Samples (Meatbass, Swirly Drums, Black and Blue Basses, Shinyguitar)
+   - Author: Karoryfer Lecolds
+   - License: CC0 1.0 Universal (Public Domain)
+   - Link: https://github.com/sfzinstruments
+
+9. Virtuosity Drums (Optional SFZ drum kit)
+   - Author: Versilian Studios / sfzinstruments
+   - License: CC0 1.0 Universal (Public Domain)
+
+10. jRhodes3d Electric Piano (Optional SFZ electric piano)
+    - Author: Jeff Learman (jlearman)
+    - License: CC-BY (samples) / CC0 (musical use & SFZ mappings)
+    - Link: https://github.com/sfzinstruments/jlearman.jRhodes3d
